@@ -1,0 +1,4 @@
+# Netlify publishes the prebuilt page in site/ (rebuilt by projection/build_site.py and committed).
+[build]
+  publish = "site"
+  command = "echo 'static site: nothing to build'"
